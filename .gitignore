@@ -1,0 +1,5 @@
+data/*.csv
+data/out/
+spark-warehouse/
+metastore_db/
+__pycache__/
